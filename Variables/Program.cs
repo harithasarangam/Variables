@@ -68,9 +68,9 @@
             Console.ReadLine();
             */
 
-           
-            
-            
+
+
+
             /*Console.WriteLine("bob's big giveaway");
             Console.Write("choose a door 1,2 or 3:");
             string userValue = Console.ReadLine();
@@ -88,10 +88,65 @@
             */
 
 
+            /*for (int i = 0; i < 10; i++)
+            {
+                if (i == 7)
+                {
+                    Console.WriteLine("found 7");
+                    break;
+                }
+                
+            }
+
+                for (int myvalue = 0; myvalue < 10; myvalue++)
+                {
+                    Console.WriteLine(myvalue);
+                }
+                Console.ReadLine();
+            */
 
 
+            /*int[] numbers = new int[5];
+
+             numbers[0] = 8;
+             numbers[1] = 10;
+             numbers[2] = 12;
+             numbers[3] = 23;
+             numbers[4] = 24;
+
+             Console.WriteLine(numbers);
+             Console.WriteLine(numbers.Length);
+             Console.ReadLine();
+            */
 
 
+            /*
+            string[] names = new string[]{ "sam", "anna", "candy", "sandy" };
+
+            for (int i = 0; i < names.Length; i++)
+            {
+                Console.WriteLine(names[i]);
+            }
+            Console.ReadLine();
+            foreach (string name in names)
+            {
+                Console.WriteLine(name);
+            }
+            Console.ReadLine();
+
+            */
+
+            /*
+            string zig = "you can help others to get what you want";
+            char[] charArray= zig.ToCharArray();
+            Array.Reverse(charArray);
+            foreach (char zigchar in charArray)
+            {
+                Console.Write(zigchar);
+               
+            }
+            Console.ReadLine();
+            */
 
         }
     }
